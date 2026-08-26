@@ -1,0 +1,167 @@
+{
+  "disclaimer": "サンプルデータです。実在の議員・実際の政治資金支出とは無関係です。",
+  "expenditures": [
+    {
+      "politician_name": "青木 蓮",
+      "category": "会食代",
+      "purpose": "政策勉強会後の懇談",
+      "amount": 48000,
+      "date": "2024-04-12",
+      "payee_name": "銀座 久兵衛 本店",
+      "payee_address": "東京都中央区銀座8-7-6"
+    },
+    {
+      "politician_name": "佐藤 美咲",
+      "category": "会食代",
+      "purpose": "関係者との意見交換",
+      "amount": 62000,
+      "date": "2024-05-20",
+      "payee_name": "銀座 久兵衛 本店",
+      "payee_address": "東京都中央区銀座8-7-6"
+    },
+    {
+      "politician_name": "青木 蓮",
+      "category": "会食代",
+      "purpose": "会派内打ち合わせ",
+      "amount": 35000,
+      "date": "2024-06-03",
+      "payee_name": "赤坂 菊乃井",
+      "payee_address": "東京都港区赤坂6-13-8"
+    },
+    {
+      "politician_name": "高橋 健",
+      "category": "宿泊費",
+      "purpose": "都内会合に伴う宿泊",
+      "amount": 88000,
+      "date": "2024-03-15",
+      "payee_name": "帝国ホテル東京",
+      "payee_address": "東京都千代田区内幸町1-1-1"
+    },
+    {
+      "politician_name": "伊藤 陽子",
+      "category": "会場費",
+      "purpose": "後援会会合会場借上",
+      "amount": 120000,
+      "date": "2024-02-10",
+      "payee_name": "ホテルニューオータニ",
+      "payee_address": "東京都千代田区紀尾井町4-1"
+    },
+    {
+      "politician_name": "渡辺 翔",
+      "category": "会食代",
+      "purpose": "業界団体との懇談",
+      "amount": 54000,
+      "date": "2024-07-08",
+      "payee_name": "なだ万 山茶花",
+      "payee_address": "東京都港区六本木6-10-3"
+    },
+    {
+      "politician_name": "佐藤 美咲",
+      "category": "会食代",
+      "purpose": "政策協議",
+      "amount": 41000,
+      "date": "2024-07-22",
+      "payee_name": "なだ万 山茶花",
+      "payee_address": "東京都港区六本木6-10-3"
+    },
+    {
+      "politician_name": "高橋 健",
+      "category": "会食代",
+      "purpose": "来賓との懇親",
+      "amount": 73000,
+      "date": "2024-08-01",
+      "payee_name": "ホテル椿山荘東京",
+      "payee_address": "東京都文京区関口2-10-8"
+    },
+    {
+      "politician_name": "青木 蓮",
+      "category": "交通費",
+      "purpose": "会合往復タクシー代",
+      "amount": 6800,
+      "date": "2024-04-12",
+      "payee_name": "日本交通",
+      "payee_address": "東京都港区高輪3-19-15"
+    },
+    {
+      "politician_name": "伊藤 陽子",
+      "category": "交通費",
+      "purpose": "会場までのタクシー代",
+      "amount": 4200,
+      "date": "2024-02-10",
+      "payee_name": "日本交通",
+      "payee_address": "東京都港区高輪3-19-15"
+    },
+    {
+      "politician_name": "渡辺 翔",
+      "category": "交通費",
+      "purpose": "夜間の移動",
+      "amount": 5100,
+      "date": "2024-07-08",
+      "payee_name": "国際自動車",
+      "payee_address": "東京都港区西新橋1-6-15"
+    },
+    {
+      "politician_name": "佐藤 美咲",
+      "category": "消耗品費",
+      "purpose": "資料コピー・文具",
+      "amount": 3200,
+      "date": "2024-05-21",
+      "payee_name": "ファミリーマート都庁店",
+      "payee_address": "東京都新宿区西新宿2-8-1"
+    },
+    {
+      "politician_name": "高橋 健",
+      "category": "事務所費",
+      "purpose": "打ち合わせ時の飲料",
+      "amount": 1800,
+      "date": "2024-03-16",
+      "payee_name": "スターバックス コーヒー 都庁第一本庁舎店",
+      "payee_address": "東京都新宿区西新宿2-8-1"
+    },
+    {
+      "politician_name": "伊藤 陽子",
+      "category": "会場費",
+      "purpose": "政策勉強会会場",
+      "amount": 95000,
+      "date": "2024-09-05",
+      "payee_name": "ヒルトン東京",
+      "payee_address": "東京都新宿区西新宿6-6-2"
+    },
+    {
+      "politician_name": "渡辺 翔",
+      "category": "宿泊費",
+      "purpose": "都内会合に伴う宿泊",
+      "amount": 67000,
+      "date": "2024-09-18",
+      "payee_name": "ザ・リッツ・カールトン東京",
+      "payee_address": "東京都港区赤坂9-7-1"
+    },
+    {
+      "politician_name": "青木 蓮",
+      "category": "会食代",
+      "purpose": "有識者ヒアリング",
+      "amount": 28000,
+      "date": "2024-10-02",
+      "payee_name": "山の上ホテル",
+      "payee_address": "東京都千代田区神田駿河台1-1"
+    },
+    {
+      "politician_name": "佐藤 美咲",
+      "category": "会食代",
+      "purpose": "来客応対",
+      "amount": 51000,
+      "date": "2024-10-15",
+      "payee_name": "東京會舘",
+      "payee_address": "東京都千代田区丸の内3-2-1"
+    },
+    {
+      "politician_name": "高橋 健",
+      "category": "会食代",
+      "purpose": "会派懇談",
+      "amount": 44000,
+      "date": "2024-11-08",
+      "payee_name": "吉兆 青山",
+      "payee_address": "東京都港区北青山2-14-4"
+    }
+  ]
+}

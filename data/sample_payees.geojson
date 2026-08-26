@@ -1,0 +1,493 @@
+{
+  "type": "FeatureCollection",
+  "name": "tokyo_assembly_payees",
+  "metadata": {
+    "generated_at": "2026-08-24T01:13:00",
+    "source": "mock",
+    "feature_count": 15,
+    "located_count": 15,
+    "disclaimer": "サンプルデータです。実在の議員・実際の政治資金支出とは無関係です。"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.7341, 35.68045] },
+      "properties": {
+        "payee_name": "ホテルニューオータニ",
+        "payee_address": "東京都千代田区紀尾井町4-1",
+        "lat": 35.68045,
+        "lng": 139.7341,
+        "total_amount": 120000,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "伊藤 陽子",
+            "visit_count": 1,
+            "total_amount": 120000,
+            "categories": ["会場費"],
+            "last_date": "2024-02-10",
+            "items": [
+              { "date": "2024-02-10", "amount": 120000, "category": "会場費", "purpose": "後援会会合会場借上" }
+            ]
+          }
+        ],
+        "politicians_label": "伊藤 陽子（1回 / 120,000円）",
+        "category_totals": { "会場費": 120000 },
+        "first_date": "2024-02-10",
+        "last_date": "2024-02-10",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.7619, 35.66935] },
+      "properties": {
+        "payee_name": "銀座 久兵衛 本店",
+        "payee_address": "東京都中央区銀座8-7-6",
+        "lat": 35.66935,
+        "lng": 139.7619,
+        "total_amount": 110000,
+        "visit_count": 2,
+        "unique_politicians_count": 2,
+        "politicians": [
+          {
+            "name": "佐藤 美咲",
+            "visit_count": 1,
+            "total_amount": 62000,
+            "categories": ["会食代"],
+            "last_date": "2024-05-20",
+            "items": [
+              { "date": "2024-05-20", "amount": 62000, "category": "会食代", "purpose": "関係者との意見交換" }
+            ]
+          },
+          {
+            "name": "青木 蓮",
+            "visit_count": 1,
+            "total_amount": 48000,
+            "categories": ["会食代"],
+            "last_date": "2024-04-12",
+            "items": [
+              { "date": "2024-04-12", "amount": 48000, "category": "会食代", "purpose": "政策勉強会後の懇談" }
+            ]
+          }
+        ],
+        "politicians_label": "佐藤 美咲（1回 / 62,000円）、青木 蓮（1回 / 48,000円）",
+        "category_totals": { "会食代": 110000 },
+        "first_date": "2024-04-12",
+        "last_date": "2024-05-20",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.72825, 35.65955] },
+      "properties": {
+        "payee_name": "なだ万 山茶花",
+        "payee_address": "東京都港区六本木6-10-3",
+        "lat": 35.65955,
+        "lng": 139.72825,
+        "total_amount": 95000,
+        "visit_count": 2,
+        "unique_politicians_count": 2,
+        "politicians": [
+          {
+            "name": "渡辺 翔",
+            "visit_count": 1,
+            "total_amount": 54000,
+            "categories": ["会食代"],
+            "last_date": "2024-07-08",
+            "items": [
+              { "date": "2024-07-08", "amount": 54000, "category": "会食代", "purpose": "業界団体との懇談" }
+            ]
+          },
+          {
+            "name": "佐藤 美咲",
+            "visit_count": 1,
+            "total_amount": 41000,
+            "categories": ["会食代"],
+            "last_date": "2024-07-22",
+            "items": [
+              { "date": "2024-07-22", "amount": 41000, "category": "会食代", "purpose": "政策協議" }
+            ]
+          }
+        ],
+        "politicians_label": "渡辺 翔（1回 / 54,000円）、佐藤 美咲（1回 / 41,000円）",
+        "category_totals": { "会食代": 95000 },
+        "first_date": "2024-07-08",
+        "last_date": "2024-07-22",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.6909, 35.6934] },
+      "properties": {
+        "payee_name": "ヒルトン東京",
+        "payee_address": "東京都新宿区西新宿6-6-2",
+        "lat": 35.6934,
+        "lng": 139.6909,
+        "total_amount": 95000,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "伊藤 陽子",
+            "visit_count": 1,
+            "total_amount": 95000,
+            "categories": ["会場費"],
+            "last_date": "2024-09-05",
+            "items": [
+              { "date": "2024-09-05", "amount": 95000, "category": "会場費", "purpose": "政策勉強会会場" }
+            ]
+          }
+        ],
+        "politicians_label": "伊藤 陽子（1回 / 95,000円）",
+        "category_totals": { "会場費": 95000 },
+        "first_date": "2024-09-05",
+        "last_date": "2024-09-05",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.75855, 35.67218] },
+      "properties": {
+        "payee_name": "帝国ホテル東京",
+        "payee_address": "東京都千代田区内幸町1-1-1",
+        "lat": 35.67218,
+        "lng": 139.75855,
+        "total_amount": 88000,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "高橋 健",
+            "visit_count": 1,
+            "total_amount": 88000,
+            "categories": ["宿泊費"],
+            "last_date": "2024-03-15",
+            "items": [
+              { "date": "2024-03-15", "amount": 88000, "category": "宿泊費", "purpose": "都内会合に伴う宿泊" }
+            ]
+          }
+        ],
+        "politicians_label": "高橋 健（1回 / 88,000円）",
+        "category_totals": { "宿泊費": 88000 },
+        "first_date": "2024-03-15",
+        "last_date": "2024-03-15",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.72685, 35.71205] },
+      "properties": {
+        "payee_name": "ホテル椿山荘東京",
+        "payee_address": "東京都文京区関口2-10-8",
+        "lat": 35.71205,
+        "lng": 139.72685,
+        "total_amount": 73000,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "高橋 健",
+            "visit_count": 1,
+            "total_amount": 73000,
+            "categories": ["会食代"],
+            "last_date": "2024-08-01",
+            "items": [
+              { "date": "2024-08-01", "amount": 73000, "category": "会食代", "purpose": "来賓との懇親" }
+            ]
+          }
+        ],
+        "politicians_label": "高橋 健（1回 / 73,000円）",
+        "category_totals": { "会食代": 73000 },
+        "first_date": "2024-08-01",
+        "last_date": "2024-08-01",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.7307, 35.66545] },
+      "properties": {
+        "payee_name": "ザ・リッツ・カールトン東京",
+        "payee_address": "東京都港区赤坂9-7-1",
+        "lat": 35.66545,
+        "lng": 139.7307,
+        "total_amount": 67000,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "渡辺 翔",
+            "visit_count": 1,
+            "total_amount": 67000,
+            "categories": ["宿泊費"],
+            "last_date": "2024-09-18",
+            "items": [
+              { "date": "2024-09-18", "amount": 67000, "category": "宿泊費", "purpose": "都内会合に伴う宿泊" }
+            ]
+          }
+        ],
+        "politicians_label": "渡辺 翔（1回 / 67,000円）",
+        "category_totals": { "宿泊費": 67000 },
+        "first_date": "2024-09-18",
+        "last_date": "2024-09-18",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.7615, 35.67805] },
+      "properties": {
+        "payee_name": "東京會舘",
+        "payee_address": "東京都千代田区丸の内3-2-1",
+        "lat": 35.67805,
+        "lng": 139.7615,
+        "total_amount": 51000,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "佐藤 美咲",
+            "visit_count": 1,
+            "total_amount": 51000,
+            "categories": ["会食代"],
+            "last_date": "2024-10-15",
+            "items": [
+              { "date": "2024-10-15", "amount": 51000, "category": "会食代", "purpose": "来客応対" }
+            ]
+          }
+        ],
+        "politicians_label": "佐藤 美咲（1回 / 51,000円）",
+        "category_totals": { "会食代": 51000 },
+        "first_date": "2024-10-15",
+        "last_date": "2024-10-15",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.7128, 35.6712] },
+      "properties": {
+        "payee_name": "吉兆 青山",
+        "payee_address": "東京都港区北青山2-14-4",
+        "lat": 35.6712,
+        "lng": 139.7128,
+        "total_amount": 44000,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "高橋 健",
+            "visit_count": 1,
+            "total_amount": 44000,
+            "categories": ["会食代"],
+            "last_date": "2024-11-08",
+            "items": [
+              { "date": "2024-11-08", "amount": 44000, "category": "会食代", "purpose": "会派懇談" }
+            ]
+          }
+        ],
+        "politicians_label": "高橋 健（1回 / 44,000円）",
+        "category_totals": { "会食代": 44000 },
+        "first_date": "2024-11-08",
+        "last_date": "2024-11-08",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.73605, 35.67185] },
+      "properties": {
+        "payee_name": "赤坂 菊乃井",
+        "payee_address": "東京都港区赤坂6-13-8",
+        "lat": 35.67185,
+        "lng": 139.73605,
+        "total_amount": 35000,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "青木 蓮",
+            "visit_count": 1,
+            "total_amount": 35000,
+            "categories": ["会食代"],
+            "last_date": "2024-06-03",
+            "items": [
+              { "date": "2024-06-03", "amount": 35000, "category": "会食代", "purpose": "会派内打ち合わせ" }
+            ]
+          }
+        ],
+        "politicians_label": "青木 蓮（1回 / 35,000円）",
+        "category_totals": { "会食代": 35000 },
+        "first_date": "2024-06-03",
+        "last_date": "2024-06-03",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.7675, 35.69935] },
+      "properties": {
+        "payee_name": "山の上ホテル",
+        "payee_address": "東京都千代田区神田駿河台1-1",
+        "lat": 35.69935,
+        "lng": 139.7675,
+        "total_amount": 28000,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "青木 蓮",
+            "visit_count": 1,
+            "total_amount": 28000,
+            "categories": ["会食代"],
+            "last_date": "2024-10-02",
+            "items": [
+              { "date": "2024-10-02", "amount": 28000, "category": "会食代", "purpose": "有識者ヒアリング" }
+            ]
+          }
+        ],
+        "politicians_label": "青木 蓮（1回 / 28,000円）",
+        "category_totals": { "会食代": 28000 },
+        "first_date": "2024-10-02",
+        "last_date": "2024-10-02",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.7354, 35.6328] },
+      "properties": {
+        "payee_name": "日本交通",
+        "payee_address": "東京都港区高輪3-19-15",
+        "lat": 35.6328,
+        "lng": 139.7354,
+        "total_amount": 11000,
+        "visit_count": 2,
+        "unique_politicians_count": 2,
+        "politicians": [
+          {
+            "name": "青木 蓮",
+            "visit_count": 1,
+            "total_amount": 6800,
+            "categories": ["交通費"],
+            "last_date": "2024-04-12",
+            "items": [
+              { "date": "2024-04-12", "amount": 6800, "category": "交通費", "purpose": "会合往復タクシー代" }
+            ]
+          },
+          {
+            "name": "伊藤 陽子",
+            "visit_count": 1,
+            "total_amount": 4200,
+            "categories": ["交通費"],
+            "last_date": "2024-02-10",
+            "items": [
+              { "date": "2024-02-10", "amount": 4200, "category": "交通費", "purpose": "会場までのタクシー代" }
+            ]
+          }
+        ],
+        "politicians_label": "青木 蓮（1回 / 6,800円）、伊藤 陽子（1回 / 4,200円）",
+        "category_totals": { "交通費": 11000 },
+        "first_date": "2024-02-10",
+        "last_date": "2024-04-12",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.75455, 35.66775] },
+      "properties": {
+        "payee_name": "国際自動車",
+        "payee_address": "東京都港区西新橋1-6-15",
+        "lat": 35.66775,
+        "lng": 139.75455,
+        "total_amount": 5100,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "渡辺 翔",
+            "visit_count": 1,
+            "total_amount": 5100,
+            "categories": ["交通費"],
+            "last_date": "2024-07-08",
+            "items": [
+              { "date": "2024-07-08", "amount": 5100, "category": "交通費", "purpose": "夜間の移動" }
+            ]
+          }
+        ],
+        "politicians_label": "渡辺 翔（1回 / 5,100円）",
+        "category_totals": { "交通費": 5100 },
+        "first_date": "2024-07-08",
+        "last_date": "2024-07-08",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.69175, 35.68963] },
+      "properties": {
+        "payee_name": "ファミリーマート都庁店",
+        "payee_address": "東京都新宿区西新宿2-8-1",
+        "lat": 35.68963,
+        "lng": 139.69175,
+        "total_amount": 3200,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "佐藤 美咲",
+            "visit_count": 1,
+            "total_amount": 3200,
+            "categories": ["消耗品費"],
+            "last_date": "2024-05-21",
+            "items": [
+              { "date": "2024-05-21", "amount": 3200, "category": "消耗品費", "purpose": "資料コピー・文具" }
+            ]
+          }
+        ],
+        "politicians_label": "佐藤 美咲（1回 / 3,200円）",
+        "category_totals": { "消耗品費": 3200 },
+        "first_date": "2024-05-21",
+        "last_date": "2024-05-21",
+        "geocode_status": "mock"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [139.6921, 35.68955] },
+      "properties": {
+        "payee_name": "スターバックス コーヒー 都庁第一本庁舎店",
+        "payee_address": "東京都新宿区西新宿2-8-1",
+        "lat": 35.68955,
+        "lng": 139.6921,
+        "total_amount": 1800,
+        "visit_count": 1,
+        "unique_politicians_count": 1,
+        "politicians": [
+          {
+            "name": "高橋 健",
+            "visit_count": 1,
+            "total_amount": 1800,
+            "categories": ["事務所費"],
+            "last_date": "2024-03-16",
+            "items": [
+              { "date": "2024-03-16", "amount": 1800, "category": "事務所費", "purpose": "打ち合わせ時の飲料" }
+            ]
+          }
+        ],
+        "politicians_label": "高橋 健（1回 / 1,800円）",
+        "category_totals": { "事務所費": 1800 },
+        "first_date": "2024-03-16",
+        "last_date": "2024-03-16",
+        "geocode_status": "mock"
+      }
+    }
+  ]
+}

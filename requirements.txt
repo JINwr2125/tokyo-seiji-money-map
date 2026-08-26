@@ -1,0 +1,10 @@
+python-dotenv>=1.0.1
+tqdm>=4.66.0
+google-genai>=1.0.0
+pypdf>=5.0.0
+pdf2image>=1.17.0
+pillow>=10.0.0
+numpy>=1.26.0
+rapidocr-onnxruntime>=1.4.0
+json-repair>=0.30.0
+tenacity>=8.2.0
