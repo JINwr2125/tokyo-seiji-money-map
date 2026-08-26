@@ -7,28 +7,28 @@ export const ATTENTION_TAGS: {
   keywords: string[];
 }[] = [
   {
-    id: "sushi",
-    emoji: "🍣",
-    label: "高級寿司・割烹",
-    keywords: ["寿司", "鮨", "久兵衛", "なだ万", "吉兆", "菊乃井", "割烹", "會舘", "会舘"],
+    id: "print",
+    emoji: "🖨️",
+    label: "印刷・広報物",
+    keywords: ["印刷", "プリント", "オフセット"],
   },
   {
-    id: "hotel",
-    emoji: "🏨",
-    label: "高級ホテル",
-    keywords: ["ホテル", "ヒルトン", "リッツ", "帝国", "椿山荘", "オータニ"],
+    id: "party",
+    emoji: "🎉",
+    label: "政治資金パーティー",
+    keywords: ["パーティー", "パーティ"],
   },
   {
-    id: "yakiniku",
-    emoji: "🥩",
-    label: "焼肉・ステーキ",
-    keywords: ["焼肉", "焼き肉", "ステーキ", "叙々苑"],
+    id: "newspaper",
+    emoji: "📰",
+    label: "新聞広告",
+    keywords: ["新聞", "読売", "朝日新聞", "毎日新聞", "産経", "東京新聞"],
   },
   {
-    id: "taxi",
-    emoji: "🚕",
-    label: "タクシー・交通",
-    keywords: ["タクシー", "交通", "ハイヤー", "国際自動車"],
+    id: "parking",
+    emoji: "🅿️",
+    label: "駐車場",
+    keywords: ["駐車場", "パーキング"],
   },
 ];
 

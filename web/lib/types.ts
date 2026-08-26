@@ -50,7 +50,7 @@ export type PayeeCollection = FeatureCollection<Point, RawPayeeProperties> & {
 export type CategoryFilter = "all" | "dining" | "lodging" | "other";
 export type SizeBy = "total_amount" | "visit_count";
 export type RankingMode = "visit_count" | "total_amount";
-export type AttentionTag = "sushi" | "hotel" | "yakiniku" | "taxi";
+export type AttentionTag = "print" | "party" | "newspaper" | "parking";
 
 export type Filters = {
   category: CategoryFilter;

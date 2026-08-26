@@ -33,7 +33,7 @@ function parseFiltersFromUrl(): { filters: Filters; payeeName: string | null } {
   const category: CategoryFilter =
     cat === "dining" || cat === "lodging" || cat === "other" || cat === "all" ? cat : "all";
   const attentionTag: AttentionTag | null =
-    tag === "sushi" || tag === "hotel" || tag === "yakiniku" || tag === "taxi" ? tag : null;
+    tag === "print" || tag === "party" || tag === "newspaper" || tag === "parking" ? tag : null;
   return {
     filters: {
       category,
